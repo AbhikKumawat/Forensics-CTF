@@ -1,0 +1,24 @@
+services:
+  artifact_portal:
+    image: nginx:alpine
+    container_name: lnmhacks_forensics_artifacts
+    ports:
+      - "8080:80"
+    volumes:
+      - ./artifacts:/usr/share/nginx/html:ro
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx:size=16m
+      - /var/run:size=8m
+      - /tmp:size=8m
+    mem_limit: 64m
+    pids_limit: 32
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - forensics_net
+
+networks:
+  forensics_net:
+    driver: bridge
