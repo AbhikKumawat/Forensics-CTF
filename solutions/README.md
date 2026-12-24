@@ -16,3 +16,11 @@ High-level summaries and QA checks for the **LNMHacks Digital Forensics CTF** su
 - [ ] Verify `02-ghost-superblock/damaged_volume.img` builds cleanly in both default (damaged) and `--no-corrupt` QA modes.
 - [ ] Confirm `03-drift-signal` memory and PCAP artifacts are generated from the identical `CTF_FLAG` value.
 - [ ] Keep `solutions/` and all generator scripts out of the public participant distribution.
+
+Flags:
+Medium: 01-glass-archive — The Glass Archive — LNMHacks{l4y3r5_h1d3_7h3_7ru7h}
+
+Hard 1: 02-ghost-superblock — Ghost Superblock — LNMHacks{c0rrup73d_5up3rbl0ck_r3bu1ld}
+
+Hard 2: 03-drift-signal — Drift Signal — LNMHacks{71m3l1n3_5k3w_d3c0d3d}
+
